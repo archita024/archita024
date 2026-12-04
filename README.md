@@ -1,5 +1,9 @@
 # Hi 👋, I'm Archita Sablok
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=archita024&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
+</p>
+
 ### Building with Java | Exploring AI/ML | Contributing to Open Source
 
 ## 👩‍💻 About Me
@@ -78,11 +82,5 @@ A hackathon evaluation platform designed to simplify project judging and result 
 <p>
 <img src="https://github-readme-stats.vercel.app/api?username=archita024&show_icons=true&locale=en" alt="GitHub Stats"/>
 </p>
-
-<p>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=archita024&hide_current_streak=true" alt="Longest GitHub Streak"/>
-</p>
-
----
 
 ### ✨ "Learning, building, and becoming better with every commit."</h3>
