@@ -1,9 +1,5 @@
 # Hi 👋, I'm Archita Sablok
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=archita024&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
-</p>
-
 ### Building with Java | Exploring AI/ML | Contributing to Open Source
 
 ## 👩‍💻 About Me
